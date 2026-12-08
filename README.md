@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 <div align="center">
 
 # 👋 Hi, I'm Saravana Moorthy V
