@@ -20,22 +20,22 @@
 
 ---
 
-## 🚀 About Me
+##  About Me
 
 I'm a Computer Science Engineering student who enjoys turning ideas into practical software products.
 
-- 💻 Building full-stack web applications
-- 🤖 Exploring AI-powered solutions and intelligent systems
-- 🧠 Practising DSA, problem solving and software design
-- 🌐 Working with modern frontend and backend technologies
-- 🛠️ Building projects through hackathons and real-world problem statements
-- ☁️ Exploring cloud deployment, APIs and scalable applications
+-  Building full-stack web applications
+-  Exploring AI-powered solutions and intelligent systems
+-  Practising DSA, problem solving and software design
+-  Working with modern frontend and backend technologies
+-  Building projects through hackathons and real-world problem statements
+-  Exploring cloud deployment, APIs and scalable applications
 
 > **Build → Test → Learn → Improve**
 
 ---
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 ### Languages
 <p>
