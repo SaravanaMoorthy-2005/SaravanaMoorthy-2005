@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 
 # 👋 Hi, I'm Saravana Moorthy V
@@ -131,3 +132,21 @@ I prefer learning by creating projects, participating in hackathons, experimenti
 ### ⭐ If you find something useful here, consider giving the repository a star!
 
 </div>
+=======
+## Hi there 👋
+
+<!--
+**SaravanaMoorthy-2005/SaravanaMoorthy-2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
+>>>>>>> 57ec835cf80f6b98e2c115eadc7c4c55c2a8c505
