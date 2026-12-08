@@ -133,7 +133,7 @@ I prefer learning by creating projects, participating in hackathons, experimenti
 
 </div>
 =======
-## Hi there 👋
+
 
 <!--
 **SaravanaMoorthy-2005/SaravanaMoorthy-2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -149,4 +149,3 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
->>>>>>> 57ec835cf80f6b98e2c115eadc7c4c55c2a8c505
